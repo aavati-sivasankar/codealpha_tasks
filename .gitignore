@@ -1,0 +1,50 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+
+venv/
+env/
+.venv/
+ve1/
+
+# IDE
+
+.vscode/
+.idea/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Streamlit
+
+.streamlit/secrets.toml
+
+# Reports
+
+reports/
+*.pdf
+
+# Logs
+
+*.log
+
+# Temporary Files
+
+*.tmp
+
+# Model Checkpoints (optional)
+
+# Uncomment if models are too large
+
+*.pkl
+*.pth
